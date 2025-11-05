@@ -1,0 +1,563 @@
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.exe
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.xml
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.pdb
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.Form1.resources
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.Resources.resources
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\invoice.exe.manifest
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\invoice.application
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\invoice.exe
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\invoice.pdb
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\invoice.xml
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\FlashControlV71.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\stdole.dll
+D:\JM 916\Invoice\SRS\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.exe.manifest
+D:\JM 916\Invoice\SRS\invoice\obj\Debug\invoice.application
+D:\JM 916\INVOICE NEW-pallavi\SRS\invoice\obj\Debug\invoice.exe
+D:\JM 916\INVOICE NEW-pallavi\SRS\invoice\obj\Debug\invoice.xml
+D:\JM 916\INVOICE NEW-pallavi\SRS\invoice\obj\Debug\invoice.pdb
+E:\asterix technology\SRS\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix technology\SRS\invoice\bin\Debug\invoice.application
+E:\asterix technology\SRS\invoice\bin\Debug\invoice.exe
+E:\asterix technology\SRS\invoice\bin\Debug\invoice.pdb
+E:\asterix technology\SRS\invoice\bin\Debug\invoice.xml
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix technology\SRS\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix technology\SRS\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix technology\SRS\invoice\bin\Debug\stdole.dll
+E:\asterix technology\SRS\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.application
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.exe
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.xml
+E:\asterix technology\SRS\invoice\obj\Debug\invoice.pdb
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.exe
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.xml
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.pdb
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\invoice.application
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\invoice.exe
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\invoice.pdb
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\invoice.xml
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\stdole.dll
+C:\Users\User\Desktop\manushree\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\User\Desktop\manushree\srs\invoice\obj\Debug\invoice.application
+C:\Users\User\Desktop\manushree\srs - Copy\invoice\obj\Debug\invoice.exe
+C:\Users\User\Desktop\manushree\srs - Copy\invoice\obj\Debug\invoice.xml
+C:\Users\User\Desktop\manushree\srs - Copy\invoice\obj\Debug\invoice.pdb
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.exe
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.xml
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.pdb
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\invoice.application
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\invoice.exe
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\invoice.pdb
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\invoice.xml
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\stdole.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\User\Desktop\new invoices\srs - Copy\invoice\obj\Debug\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\stdole.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs - Copy\invoice\obj\Debug\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\stdole.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.application
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.exe
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.xml
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\srs\invoice\obj\Debug\invoice.pdb
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.exe
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.xml
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.pdb
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\invoice.exe.manifest
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\invoice.application
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\invoice.exe
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\invoice.pdb
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\invoice.xml
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\FlashControlV71.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\stdole.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.Form1.resources
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.Resources.resources
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.exe.manifest
+\\Dell\jm 916 final invoices\testing\srs\invoice\obj\Debug\invoice.application
+D:\NEW invoice\srs\invoice\obj\Debug\invoice.exe
+D:\NEW invoice\srs\invoice\obj\Debug\invoice.xml
+D:\NEW invoice\srs\invoice\obj\Debug\invoice.pdb
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.exe
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.xml
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.pdb
+E:\NEW invoice\srs\invoice\bin\Debug\invoice.exe.manifest
+E:\NEW invoice\srs\invoice\bin\Debug\invoice.application
+E:\NEW invoice\srs\invoice\bin\Debug\invoice.exe
+E:\NEW invoice\srs\invoice\bin\Debug\invoice.pdb
+E:\NEW invoice\srs\invoice\bin\Debug\invoice.xml
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NEW invoice\srs\invoice\bin\Debug\FlashControlV71.dll
+E:\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NEW invoice\srs\invoice\bin\Debug\stdole.dll
+E:\NEW invoice\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.Form1.resources
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.Resources.resources
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.exe.manifest
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.application
+E:\NEW invoice\srs\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.pdb
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\srs\invoice\obj\Debug\invoice.application
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.xml
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.pdb
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe.manifest
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\invoice.application
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\invoice.pdb
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\invoice.xml
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\FlashControlV71.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\stdole.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.Form1.resources
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.Resources.resources
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe.manifest
+\\KRISH-PC\SASI EDITED INVOICE sourcecode\NEW INVOICES\srs\invoice\obj\Debug\invoice.application
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.application
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\FlashControlV71.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\stdole.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.Form1.resources
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.Resources.resources
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.application
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.xml
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.pdb
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe.manifest
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.application
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.exe
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.pdb
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\invoice.xml
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\FlashControlV71.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\stdole.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.Form1.resources
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.Resources.resources
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.exe.manifest
+E:\NEW INVOICES\NEW INVOICES\srs\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\srs\srs\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\srs_silver_hassan\srs\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\38-srs silver_Channarayapatna\srs\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\srs\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\bipin jewellers\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
